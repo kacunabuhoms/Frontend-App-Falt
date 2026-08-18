@@ -1,0 +1,17 @@
+appId: com.buhoms.appdefaltantes
+productName: App de Faltantes
+directories:
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+win:
+  target: nsis
+  artifactName: ${productName}-${version}-setup.${ext}
+nsis:
+  perMachine: false        # OBLIGATORIO: con true, cada update pide UAC y el auto-update se cae
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+publish:
+  provider: generic
+  url: https://storage.googleapis.com/buho-app-de-faltantes/releases/
